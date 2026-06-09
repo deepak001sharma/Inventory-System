@@ -1,25 +1,18 @@
-# Inventory-control-system
+# InventoryPro
 
-
-A full stack inventory management application with JWT authentication and MongoDB integration.
+A full-stack Inventory Management System built with React, Node.js, Express, and MongoDB.
 
 ## Features
-- User Login Authentication
-- JWT Protected Routes
-- Product Category Management
-- CRUD Operations
-- Responsive UI
+- User Authentication
+- Product Management
+- Category Management
+- Inventory Tracking
+- Payment History
+- AI Chatbot Assistant
 
 ## Tech Stack
 - React
 - Node.js
 - Express.js
 - MongoDB
-
-## Run Project
-
-Frontend:
-npm run dev
-
-Backend:
-npm start
+- JWT Authentication

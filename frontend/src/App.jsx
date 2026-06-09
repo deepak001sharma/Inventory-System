@@ -7,6 +7,12 @@ import Products from './pages/Products';
 import Categories from './pages/Categories';
 import Layout from './components/Layout';
 import ProtectedRoute from './components/ProtectedRoute';
+import Paymentstatus from './pages/Paymentstatus';
+import Profile from './pages/Profile';
+import Chat from "./pages/Chat";
+import FloatingChatbot from "./components/FloatingChatbot";
+import './index.css';
+
 
 function App() {
   return (
@@ -19,8 +25,13 @@ function App() {
             <Route index element={<Dashboard />} />
             <Route path="products" element={<Products />} />
             <Route path="categories" element={<Categories />} />
+            <Route path="paymentstatus" element={<Paymentstatus />} />
+            <Route path="profile" element={<Profile />} />
+            <Route path="/chatbot" element={<Chat />} />
           </Route>
+          
         </Routes>
+        <FloatingChatbot />
       </AuthProvider>
     </Router>
   );

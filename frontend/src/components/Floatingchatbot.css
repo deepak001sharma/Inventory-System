@@ -1,0 +1,74 @@
+.chat-float-btn {
+  position: fixed;
+  right: 30px;
+  bottom: 30px;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: none;
+  background: #4f46e5;
+  color: white;
+  font-size: 30px;
+  cursor: pointer;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+  z-index: 999999;
+}
+.chat-popup {
+  position: fixed;
+  right: 30px;
+  bottom: 120px;
+
+  width: 400px;
+  height: 75vh;   /* pehle 550 ya 600 ho to kam karo */
+  max-height: 550px;
+
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+
+  z-index: 999999;
+}
+
+/*.chat-popup {
+  position: fixed;
+  bottom: 110px;
+  right: 30px;
+
+  width: 400px;
+  height: 80vh;
+  max-width: 90vw;
+
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  z-index: 999998;
+
+  display: flex;
+  flex-direction: column;
+}
+*/
+.chat-header {
+  background: #4f46e5;
+  color: white;
+  padding: 12px 15px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  min-height: 50px;
+}
+
+.close-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}

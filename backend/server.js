@@ -8,6 +8,9 @@ import authRoutes from "./routes/auth.routes.js";
 import categoryRoutes from "./routes/category.routes.js";
 import productRoutes from "./routes/product.routes.js";
 import dashboardRoutes from "./routes/dashboard.routes.js";
+import PaymentstatusRoutes from "./routes/Paymentstatus.routes.js";
+import profileRoutes from "./routes/Profile.routes.js";
+import chatbotRoutes from "./routes/chatbot.routes.js";
 
 // Load environment variables
 dotenv.config();
@@ -26,10 +29,17 @@ app.use("/api/auth", authRoutes);
 app.use("/api/categories", categoryRoutes);
 app.use("/api/products", productRoutes);
 app.use("/api/dashboard", dashboardRoutes);
+app.use("/api/paymentstatus", PaymentstatusRoutes);
+app.use("/api/profile", profileRoutes);
+app.use("/uploads", express.static("uploads")); // Serve uploaded files
+app.use("/api/chatbot", chatbotRoutes);
 
 // ✅ Home route (fix for "Cannot GET /")
 app.get("/", (req, res) => {
   res.send("Server is running...");
+});
+app.get("/abc", (req, res) => {
+  res.send("ABC Working");
 });
 
 // Error handler (always last)
